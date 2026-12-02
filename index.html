@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactive To-Do List | Gowtham S</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+
+  <main class="app-container">
+    <header class="app-header">
+      <h1>Task Manager</h1>
+      <p class="subtitle">Stay organized — tasks save automatically</p>
+    </header>
+
+    <!-- Step 2: Form with text input and Add button -->
+    <form id="todo-form" class="todo-form" autocomplete="off">
+      <label for="task-input" class="visually-hidden">New task</label>
+      <input
+        type="text"
+        id="task-input"
+        placeholder="What needs to be done?"
+        required
+      >
+      <button type="submit" class="btn-add">Add</button>
+    </form>
+
+    <!-- Step 7: Filter controls (All, Active, Done) -->
+    <div class="controls-bar">
+      <div class="filters" role="group" aria-label="Filter tasks">
+        <button type="button" class="filter-btn active" data-filter="all">All</button>
+        <button type="button" class="filter-btn" data-filter="active">Active</button>
+        <button type="button" class="filter-btn" data-filter="done">Done</button>
+      </div>
+      <button type="button" id="clear-completed" class="btn-clear">Clear completed</button>
+    </div>
+
+    <!-- Step 2: Empty ul for tasks -->
+    <ul id="task-list" class="task-list" aria-live="polite"></ul>
+
+    <!-- Step 2: p for the counter of remaining tasks -->
+    <footer class="app-footer">
+      <p id="task-counter" class="task-counter">0 tasks left</p>
+    </footer>
+  </main>
+
+</body>
+</html>
